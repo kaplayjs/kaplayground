@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.5.5] - 2026-12-24
+
+### Added
+
+- Updated Crew with many new sprites, Christmas related mostly.
+  Read more in the [Crew changelog](https://github.com/kaplayjs/crew/releases/tag/2.2.0). - @imaginarny
+- Added Project and File Size to Project Details - @imaginarny
+- Added PWA support to make app installable on more devices/browsers and improved its appearance - @lajbel, @imaginarny
+
+### Changed
+
+- Increased URL sharing limit from 2048 to 4000 chars and made the over-limit sharing modal more helpful - @imaginarny
+- Enabled Project Details also for unsaved projects - @imaginarny
+
 ## [2.5.4] - 2026-10-05
 
 ### Added

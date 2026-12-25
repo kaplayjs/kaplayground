@@ -1,7 +1,7 @@
 {
   "name": "kaplayground",
   "type": "module",
-  "version": "2.5.4",
+  "version": "2.5.5",
   "bin": "scripts/cli.js",
   "scripts": {
     "preinstall": "git submodule update --init",
@@ -27,7 +27,7 @@
     "@fontsource-variable/rubik": "^5.1.0",
     "@fontsource/dm-mono": "^5.2.5",
     "@formkit/drag-and-drop": "^0.0.38",
-    "@kaplayjs/crew": "^2.1.0",
+    "@kaplayjs/crew": "^2.2.0",
     "@monaco-editor/loader": "1.5.0",
     "@monaco-editor/react": "4.7.0",
     "@radix-ui/react-context-menu": "^2.2.2",
